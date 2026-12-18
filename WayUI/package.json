@@ -2,7 +2,7 @@
   "name": "wayui",
   "version": "0.1.0",
   "description": "WayUI — a lightweight game engine with WayScript support",
-  "type": "module",
+  "type": "commonjs",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
